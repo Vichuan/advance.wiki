@@ -4,8 +4,6 @@
 
 目前我们用的是的Spring mvc的，数据都统一放到responseBody 里面格式为
 
-![image](http://note.youdao.com/yws/res/1629/DDF27B04075B4846B769D7AAF03D65E0)
-
 controller 的实例代码如下
 
 ```java
@@ -19,7 +17,6 @@ public BaseResult<String> addFeatures(@RequestBody @Validated BatchTargetFeature
 }
 ```
 
-
 为了更好区分层次对象
 
 **controller**
@@ -31,7 +28,6 @@ public BaseResult<String> addFeatures(@RequestBody @Validated BatchTargetFeature
 出参： xxxVo
 
 不强制废除基础类型，对于只需要单个参数场景还是允许存在，不过考虑到以后接口标准化。推荐用对象
-
 
 **service**
 
